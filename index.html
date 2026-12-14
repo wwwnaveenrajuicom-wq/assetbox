@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AssetBox · Free creative assets</title>
+<link rel="preconnect" href="https://api.fontshare.com"><link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://api.fontshare.com/v2/css?f[]=clash-display@500,600,700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css"></head><body>
+<div id="pre"><div class="mask"><span class="wm">AssetBox</span></div></div>
+<header id="hd" hidden><div class="brand"><svg viewBox="0 0 100 100" width="26" fill="none" stroke="url(#ag)" stroke-width="7" stroke-linejoin="round"><defs><linearGradient id="ag" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6366f1"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs><path d="M50 10 86 30v40L50 90 14 70V30Z"/><path d="M14 30l36 20 36-20M50 50v40"/></svg><b>AssetBox</b></div>
+<div class="row"><span id="who" class="muted small"></span><button id="out" class="btn ghost small">Log out</button></div></header>
+<main>
+<section id="login" class="view on"><form id="form" class="card auth" novalidate><h2 id="at">Welcome back</h2><p class="muted small" id="as">Sign in to search and download free creative assets.</p>
+<label class="small muted" for="em">Email</label><input id="em" type="email" autocomplete="email" placeholder="you@studio.com">
+<label class="small muted" for="pw">Password</label><input id="pw" type="password" autocomplete="current-password" placeholder="At least 6 characters">
+<div id="err" class="small bad" hidden></div><button class="btn pri" id="go">Sign in</button>
+<div class="row between"><button type="button" class="btn ghost small" id="tog">Create account</button><button type="button" class="btn ghost small" id="demo">Quick Creator Demo Login</button></div></form></section>
+<section id="hub" class="view"><form id="sf" class="sbar" role="search"><input id="q" type="search" placeholder="Search free videos, photos, vectors and sounds…" aria-label="Search assets"><button class="btn pri">Search</button></form>
+<nav id="cats"><button data-cat="all" class="on">All</button><button data-cat="videos">Videos</button><button data-cat="photos">Photos</button><button data-cat="vectors">Vectors &amp; PNGs</button><button data-cat="audio">Audio &amp; SFX</button></nav>
+<div id="meta" class="muted small" style="margin-bottom:14px"></div><div id="grid" class="masonry"></div><div class="row" style="justify-content:center"><button id="more" class="btn ghost" hidden>Load more</button></div></section>
+<section id="admin" class="view"><div class="ttl"><h2>Analytics</h2><p class="muted small">Private view. Updates live.</p></div><div id="oerr" class="small bad" hidden></div>
+<div class="metrics k4" id="mx"></div>
+<div class="card"><h3>Downloads by category</h3><div class="split"><div id="donut" class="donut"></div><div class="lg" id="catLg"></div></div></div>
+<div class="card"><h3>Top searched keywords</h3><div class="tw"><table><thead><tr><th>Keyword</th><th>Searches</th><th>Asset clicks</th><th>Downloads</th></tr></thead><tbody id="kw"></tbody></table></div></div>
+<div class="card"><div class="row between wrap" style="margin:0 0 10px"><h3 style="margin:0">Live activity log</h3><div class="row" style="margin:0"><button id="csv" class="btn ghost small">Export CSV</button><button id="reset" class="btn ghost small">Reset Data</button></div></div><div class="feed" id="feed"></div></div></section>
+</main><div id="toast"></div>
+<script src="supabase-config.js"></script><script src="app.js"></script></body></html>
